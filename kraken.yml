@@ -1,0 +1,4 @@
+schedule: "*/15 8-18 * 0,4,7,10 1-5"
+retries: 2
+retry_delay_minutes: 5
+timeout_minutes: 30
